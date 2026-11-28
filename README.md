@@ -1,11 +1,6 @@
 # Insurance-Claims-Fraud-Detection
 
- Data Preparation 
-
-Data Exploration
-
-Feature Engineering
-
+ 
 Model Development
 
   Decision Tree Baseline
@@ -20,7 +15,4 @@ Model Development
   
   Stacking Ensemble
   
-Model Evaluation
-
-Stakeholder Recommendations
 
