@@ -1,7 +1,7 @@
 # Insurance-Claims-Fraud-Detection
 
  
-Model Development
+<h2> Model Development </h2>
 
   Decision Tree Baseline
   
