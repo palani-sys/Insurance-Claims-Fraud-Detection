@@ -1,6 +1,6 @@
 # Insurance-Claims-Fraud-Detection
 
-<b2> Data Preparation </b2>
+ Data Preparation 
 
 Data Exploration
 
